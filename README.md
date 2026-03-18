@@ -1,4 +1,4 @@
-#News Articles Clasification
+# News Articles Clasification
 
 This project aims to integrate Deep Learning with Big Data by developing a Text Classification Model to categorize news articles into topics such as sports, business, and technology.
 
